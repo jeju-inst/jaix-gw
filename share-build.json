@@ -1,7 +1,7 @@
 {
   "source_repo": "jeju-inst/ji-gw-ai",
-  "source_sha": "b804d36ca9e5a1de30631b62f5b99038daac6b48",
-  "runtime_version": "2026.11.27.4",
+  "source_sha": "0b77ecbb0d4d23437b2851f2374515475a9c21f8",
+  "runtime_version": "2026.11.27.5",
   "runtime_latest": "https://jaix.namun.net/gw/latest.json",
-  "content_hash": "25bda1171809404e20f774e43ad7a0404b54982251dd1780e3e2ff3baf78e00e"
+  "content_hash": "591d56e5c19bb3a88f4c1a6d033053f7e6aa46b181e5405c3f45a3e0a557a6b5"
 }
